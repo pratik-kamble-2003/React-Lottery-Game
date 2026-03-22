@@ -1,8 +1,7 @@
 # React-Lottery-Game
-Ticket Lottery Game using react and vite
-
-A simple and interactive Lottery Game built with React and Vite.
-Users can generate a lottery ticket with random numbers and check whether they’ve won based on predefined rules.
+- Ticket Lottery Game using react and vite
+- A simple and interactive Lottery Game built with React and Vite.
+- Users can generate a lottery ticket with random numbers and check whether they’ve won based on predefined rules.
 
 🚀 Features
 
@@ -18,15 +17,15 @@ Users can generate a lottery ticket with random numbers and check whether they�
 
 🛠️ Tech Stack
 
-React 19
+- React 19
 
-Vite
+- Vite
 
-JavaScript (ES Modules)
+- JavaScript (ES Modules)
 
-CSS
+- CSS
 
-ESLint
+- ESLint
 
 📁 Project Structure
 Ticket-Lottery-Game/
@@ -48,55 +47,53 @@ Ticket-Lottery-Game/
 
 🎮 How the Game Works
 
-The app generates a lottery ticket with random numbers.
+- The app generates a lottery ticket with random numbers.
 
-Each ticket is displayed using reusable components.
+- Each ticket is displayed using reusable components.
 
-A helper function determines whether the ticket meets the winning condition.
+- A helper function determines whether the ticket meets the winning condition.
 
-The result (win/lose) is shown to the user.
+- The result (win/lose) is shown to the user.
 
 📦 Installation & Setup
 
-Clone the repository
+- Clone the repository
 
-git clone <your-repo-url>
+- git clone <your-repo-url>
 
 
-Navigate to the project folder
+- Navigate to the project folder
 
-cd Ticket-Lottery-Game
+- cd Ticket-Lottery-Game
 
 
 Install dependencies
 
-npm install
+- npm install
 
 
 Start the development server
 
-npm run dev
+- npm run dev
 
 
-Open your browser and visit:
-
-http://localhost:5173
+Open your browser and visit: http://localhost:5173
 
 🏗️ Build for Production
-npm run build
+- npm run build
 
 
 Preview the production build:
 
-npm run preview
+- npm run preview
 
 🧠 Learning Goals
 
-This project is great for practicing:
+- This project is great for practicing:
 
-React component composition
+- React component composition
 
-Props and reusable UI components
+- Props and reusable UI components
 
 Basic game logic in React
 
